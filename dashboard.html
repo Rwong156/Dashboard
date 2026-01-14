@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smartboard Dashboard (Auto-Green)</title>
+    <style>
+        :root {
+            --bg-color: #f4f6f8;
+            --card-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #666666;
+            --border-color: #e0e0e0;
+            --p1-green: #2e7d32;
+            --p1-bg: #e8f5e9; /* Light Green Background */
+            --p2-yellow: #f9a825;
+            --p3-blue: #1565c0;
+            --risk-red: #d32f2f;
+            --risk-bg: #ffebee;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container { max-width: 1200px; margin: 0 auto; }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+        h1 { margin: 0; font-size: 1.8rem; color: #000; }
+        .subtitle { color: var(--text-muted); margin-top: 5px; font-size: 1rem; }
+
+        .sheet-btn {
+            display: inline-flex; align-items: center; margin-top: 15px;
+            background-color: #0f9d58; color: white; padding: 8px 16
